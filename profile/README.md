@@ -1,3 +1,5 @@
+<a href="https://github.com/PROTEGER-NR1-EPT/PROTEGER-NR1-EPT"><img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=1451da&height=120&section=header"/></a>
+
 ## Hi there 👋
 
 <!--
@@ -10,3 +12,4 @@
 🍿 Fun facts - what does your team eat for breakfast?
 🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 -->
+<a href="https://github.com/PROTEGER-NR1-EPT/PROTEGER-NR1-EPT"><img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=1451da&height=120&section=footer"/></a>
